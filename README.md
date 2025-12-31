@@ -110,6 +110,12 @@ Detailed instructions for each supported model are provided in their respective 
 3. **Run**: Execute the provided Python script to run inference with acceleration.
 **For complete instructions, please refer to the [README](./EasyCache4Wan2.1/README.md).**
 
+### Realtime WebSocket video streaming demo (Python)
+This repo also includes a small standalone realtime video streaming server/client using Python WebSockets:
+
+- Code: [`realtime_websocket_video/`](./realtime_websocket_video/)
+- Quick start: see [`realtime_websocket_video/README.md`](./realtime_websocket_video/README.md)
+
 ## 🎯 To Do
 
 - [x] Support HunyuanVideo
